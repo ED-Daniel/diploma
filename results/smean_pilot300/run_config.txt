@@ -1,0 +1,10 @@
+iterations=300
+use_fixed_key=no
+fixed_key=0x00000000
+seed=7
+threads=10
+series_label=pilot300
+series=M1,M10,FULL
+material=ceil(1/P_AB),ceil(10/P_AB),32768
+backend_mode=cpu
+active_backend=cpu (pthreads)

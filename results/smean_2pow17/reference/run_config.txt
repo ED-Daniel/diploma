@@ -1,0 +1,10 @@
+iterations=1
+use_fixed_key=yes
+fixed_key=0xDEADBEEF
+seed=1
+threads=10
+series_label=reference
+series=M1,M10,FULL
+material=ceil(1/P_AB),ceil(10/P_AB),32768
+backend_mode=cpu
+active_backend=cpu (pthreads)

@@ -1,0 +1,2 @@
+key,rounds,threads,alpha_in,beta_out,count,denominator,probability,log2p,mean_max,elapsed_sec
+0xDEADBEEF,10,2,0x0040,0x0800,36,65536,0.0005493164,-10.8301,11.3829,7.1130

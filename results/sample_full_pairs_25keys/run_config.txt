@@ -1,0 +1,11 @@
+iterations=25
+use_fixed_key=no
+fixed_key=0x00000000
+seed=7
+sample_factor_m=100.000000
+sample_cap=32768
+full_material=yes
+series_label=full_pairs
+top_count=32
+threads=2
+reuse_char_summary=(none)

@@ -1,0 +1,3 @@
+[1/1] key=0xDEADBEEF A=0x0040 B=0x0800 cnt=36 P=2^-10.83 | S_ср: M1=2^-15.04 M10=2^-15.12 FULL=2^-15.15 | S_ист(FULL)=2^-10.83 | 0.71s
+
+Готово. summary.csv: results/smean_2pow17/reference/summary.csv
