@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>Label</key>
+	<string>local.minigost9r.experiment131072</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>-c</string>
+		<string>set -eu
+if [ -s aggregate_report.csv ]; then exit 0; fi
+./diff_smean --count 131072 --seed 1 --threads 10 --resume --output-dir .
+./venv/bin/python summarize_smean.py .
+</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/ed-daniel/Library/Application Support/MiniGost9r/131072/errors.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/ed-daniel/Library/Application Support/MiniGost9r/131072/run.log</string>
+	<key>ThrottleInterval</key>
+	<integer>60</integer>
+	<key>WorkingDirectory</key>
+	<string>/Users/ed-daniel/Library/Application Support/MiniGost9r/131072</string>
+</dict>
+</plist>

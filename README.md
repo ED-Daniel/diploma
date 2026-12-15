@@ -39,6 +39,8 @@ bash tools/server_run.sh --count 131072 --run-dir results/smean_2pow17 --resume
 - **Как это работает (математика)** — [docs/METHOD_RU.md](docs/METHOD_RU.md)
 - **Что и как запускать** — [RUNBOOK_RU.md](RUNBOOK_RU.md)
 - **Теория простым языком** — [misc/UCHIT.md](misc/UCHIT.md)
+- **Почему фон не зависит от объёма материала** (с доказательством и сравнением
+  с линейным методом) — [misc/WHY_SMEAN_CONST.md](misc/WHY_SMEAN_CONST.md)
 - Ядро шифра — `include/minigost_core.h`, `src/minigost.py`
 - Основной эксперимент — `tools/diff_smean.c` (+ GPU `tools/diff_char_cuda.cu`)
 - Поиск характеристики для одного ключа — `tools/compute_diff_char.c`

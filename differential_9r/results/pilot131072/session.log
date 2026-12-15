@@ -1,0 +1,2 @@
+shell-init: error retrieving current directory: getcwd: cannot access parent directories: Operation not permitted
+/bin/bash: /Users/ed-daniel/Documents/Projects/diploma/differential_9r/run_smean.sh: Operation not permitted

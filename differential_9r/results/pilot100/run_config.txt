@@ -1,0 +1,14 @@
+rounds=9
+prefix_rounds=7
+key_bits=24
+schedule=123123321
+iterations=100
+use_fixed_key=no
+fixed_key=0x000000
+seed=1
+threads=10
+series_label=default
+series=M1,M10,FULL
+material=ceil(1/P_AB),ceil(10/P_AB),32768
+backend_mode=cpu
+active_backend=cpu (pthreads)
